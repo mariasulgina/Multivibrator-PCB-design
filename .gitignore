@@ -1,0 +1,10 @@
+.DS_Store
+.history/
+*-backups/
+*.kicad_prl
+~*.lck
+*.kicad_pro-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.tmp
+*.zip
